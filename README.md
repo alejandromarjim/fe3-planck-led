@@ -4,18 +4,22 @@
 
 Ajuste de la tensión umbral de los LED frente a 1/λ para obtener la constante de Planck. Se puede trabajar en **MATLAB** o en **Python**.
 
+**Carpetas:** elija la de MATLAB o la de Python; las dos hacen lo mismo.
+- `matlab/`: los programas de MATLAB (en `matlab/en/`, con los comentarios en inglés).
+- `python/`: los mismos programas en Python, como archivos `.py` y como cuadernos de Jupyter `.ipynb` (en `python/en/`, con los comentarios en inglés), y `requirements.txt` con las librerías.
+
 **Descargar:** botón verde «Code» → «Download ZIP» y descomprima la carpeta.
 
-## Opción 1: MATLAB
+## Opción 1: MATLAB (carpeta `matlab/`)
 
 | Archivo | Para qué |
 |---|---|
-| `ajuste_planck.m` | Ajusta V0 = m/λ + b y calcula h = m·e/c con su incertidumbre. Lleva datos de ejemplo: sustitúyalos por los suyos. Es el código del guion. |
-| `en/planck_fit.m` | La misma versión con los comentarios en inglés. |
+| `matlab/ajuste_planck.m` | Ajusta V0 = m/λ + b y calcula h = m·e/c con su incertidumbre. Lleva datos de ejemplo: sustitúyalos por los suyos. Es el código del guion. |
+| `matlab/en/planck_fit.m` | La misma versión con los comentarios en inglés. |
 
 **Necesita:** MATLAB con *Statistics and Machine Learning Toolbox* (usa `fitlm`).
 
-## Opción 2: Python (sin MATLAB)
+## Opción 2: Python (carpeta `python/`, sin MATLAB)
 
 | Archivo | Para qué |
 |---|---|
@@ -42,18 +46,22 @@ Física Experimental III · Grado en Física · Universidad de Castilla-La Manch
 
 Fit of the LED threshold voltage against 1/λ to obtain Planck's constant. You can work in **MATLAB** or in **Python**.
 
+**Folders:** choose the MATLAB one or the Python one; both do the same.
+- `matlab/`: the MATLAB programs (in `matlab/en/`, with comments in English).
+- `python/`: the same programs in Python, as `.py` files and as Jupyter notebooks `.ipynb` (in `python/en/`, with comments in English), and `requirements.txt` with the libraries.
+
 **Download:** green “Code” button → “Download ZIP” and unzip the folder.
 
-## Option 1: MATLAB
+## Option 1: MATLAB (`matlab/` folder)
 
 | File | Purpose |
 |---|---|
-| `en/planck_fit.m` | Fits V0 = m/λ + b and computes h = m·e/c with its uncertainty. It contains sample data: replace them with your own. This is the code in the lab script. |
-| `ajuste_planck.m` | Spanish version. |
+| `matlab/en/planck_fit.m` | Fits V0 = m/λ + b and computes h = m·e/c with its uncertainty. It contains sample data: replace them with your own. This is the code in the lab script. |
+| `matlab/ajuste_planck.m` | Spanish version. |
 
 **Requires:** MATLAB with the *Statistics and Machine Learning Toolbox* (it uses `fitlm`).
 
-## Option 2: Python (without MATLAB)
+## Option 2: Python (`python/` folder, without MATLAB)
 
 | File | Purpose |
 |---|---|
