@@ -1,0 +1,17 @@
+% Example data (replace with your own)
+lambda = [940 630 590 525 470 400]' * 1e-9;   % m
+V0     = [1.17 1.82 1.95 2.21 2.49 2.95]';    % V
+
+% Linear fit: V0 = m*(1/lambda) + b
+mdl = fitlm(1./lambda, V0);
+m  = mdl.Coefficients.Estimate(2);   % slope = h*c/e
+dm = mdl.Coefficients.SE(2);         % its standard error
+
+e = 1.602176634e-19;   % C
+c = 299792458;         % m/s
+h  = m * e / c;
+dh = dm * e / c;
+fprintf('h = (%.2f +/- %.2f)e-34 J s\n', h*1e34, dh*1e34);
+
+plot(mdl);
+xlabel('1/lambda (1/m)');  ylabel('V_0 (V)');
